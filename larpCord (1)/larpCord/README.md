@@ -1,4 +1,4 @@
-# larpCord 🎮
+# larpCord 
 
 120+ games in 8 categories, plus search over Discord's full list of 25k+ games.
 
@@ -18,3 +18,5 @@ Leave both lines empty and it looks exactly like a real detected game: "Playing 
 - "Discord is running as admin": run larpCord as admin too, or restart Discord normally.
 - Discord PTB, Canary and Vesktop work too. The browser version doesn't.
 - Hit **Debug log** to see exactly what gets sent to Discord and what it replies. Errors show in red.
+*NOTICE*
+IT DOESNT WORK WITH ORB QUEST OR ANYTHING IT IS ONLY FOR LARPING HAVING A GAME
