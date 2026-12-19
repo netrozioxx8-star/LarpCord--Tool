@@ -352,7 +352,7 @@ class Larper:
         self.thread = None
 
 
-# ======================= GUI (Discord look) =======================
+# ======================= GUI =======================
 C = dict(
     rail="#1e1f22", side="#2b2d31", main="#313338", card="#2b2d31", input="#1e1f22",
     hover="#35373c", sel="#404249", text="#f2f3f5", body="#dbdee1", sub="#b5bac1", muted="#949ba4",
@@ -439,8 +439,8 @@ class App(tk.Tk):
         top = tk.Frame(side, bg=C["side"], height=56)
         top.pack(fill="x")
         top.pack_propagate(False)
-        tk.Label(top, text="🎮", bg=C["side"], font=(FONT, 16)).pack(side="left", padx=(16, 6))
-        tk.Label(top, text="larpCord", bg=C["side"], fg=C["text"], font=(FONT, 14, "bold")).pack(side="left")
+        tk.Label(top, text=".", bg=C["side"], font=(FONT, 16)).pack(side="left", padx=(16, 6))
+        tk.Label(top, text="larpCord-Tool", bg=C["side"], fg=C["text"], font=(FONT, 14, "bold")).pack(side="left")
         tk.Frame(side, bg="#1f2023", height=1).pack(fill="x")
 
         sb = tk.Frame(side, bg=C["side"])
@@ -780,3 +780,4 @@ class App(tk.Tk):
 
 if __name__ == "__main__":
     App().mainloop()
+  #If you see this well why tf are you looking at the code i aint hiding nothing
